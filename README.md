@@ -1,16 +1,17 @@
 # Zepto-Quick-Commerce-Analytics
 
-# Project Objectives:
-## Analyze Overall Performance
-## Track Important KPIs
-## Category Wise Sales 
-## Average Discount By Category
-## Inventory Value By Category 
-## Out of Stock %
+## Project Objectives:
+### Analyze Overall Performance
+### Track Important KPIs
+### Category Wise Sales 
+### Average Discount By Category
+### Inventory Value By Category 
+### Out of Stock %
 
 
-### Zepto Quick Commerce Analytics is an end-to-end data analytics project developed using Excel, SQL, Power Query, DAX, and Power BI to analyze sales, product performance, customer orders, profitability, and operational trends.
-### The project transforms raw transactional data into an interactive Power BI dashboard with KPIs, charts, slicers, and filters. It provides insights into sales performance, top-performing products and categories, regional trends, payment methods, quantity sold, and profitability, helping businesses make data-driven decisions related to sales, inventory, and operations.
+Zepto Quick Commerce Analytics is an end-to-end data analytics project developed using Excel, SQL, Power Query, DAX, and Power BI to analyze sales, product performance, customer orders, profitability, and operational trends.
+
+The project transforms raw transactional data into an interactive Power BI dashboard with KPIs, charts, slicers, and filters. It provides insights into sales performance, top-performing products and categories, regional trends, payment methods, quantity sold, and profitability, helping businesses make data-driven decisions related to sales, inventory, and operations.
 
 # Key Findings
 Identified top-performing products and categories based on sales and quantity sold.
